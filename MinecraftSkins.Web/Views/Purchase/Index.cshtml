@@ -1,0 +1,25 @@
+﻿@model PurchaseRequestDto
+
+<h2>Purchase Skin</h2>
+
+<form method="post">
+
+    <div class="mb-3">
+        <label>Skin ID</label>
+        <input asp-for="SkinId" class="form-control" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label>Buyer ID</label>
+        <input asp-for="BuyerId" class="form-control" />
+    </div>
+
+    <button class="btn btn-success">Confirm Purchase</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-info mt-3">
+        @ViewBag.Message
+    </div>
+}
